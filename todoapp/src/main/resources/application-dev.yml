@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: todo-application
+
+  datasource:
+    url: jdbc:postgresql://172.16.231.136:31108/todo-application-db?currentSchema=todo_application
+    username: talkremit
+    password: PNRwix5LuHm2JStueMfdmMn1kooJ0tyCp0CoURsv21Zpw0k9Ui0lanC7R7RBSBvC
+    driver-class-name: org.postgresql.Driver
+
+server:
+ port: 8081
